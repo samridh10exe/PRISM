@@ -1,10 +1,23 @@
 # PRISM
-PRISM: Investigating Progressive Representation Integration and Dynamic Fusion Strategies 
 
-### Project Overview 
-Target Model: DeepSeek-R1-Distill-Qwen-1.5B
-Reference Paper: "A Representation Engineering Perspective on the Effectiveness of Multi-Turn Jailbreaks"
+`PRISM` is a research-note repository for tracking experiments on progressive representation integration and dynamic fusion strategies.
 
-Current Status: ✅ Phase 1 Complete + Automated Pipeline - Infrastructure, manual validation, and comprehensive automated attack generation implemented
+## Install
 
-🚀 Quick Start
+```bash
+git clone https://github.com/samridh10exe/PRISM.git
+cd PRISM
+```
+
+## Usage
+
+```bash
+ls
+README.md LICENSE
+```
+
+## How It Works
+
+The public repo currently contains notes only. Push the experiment scripts, configs, and result artifacts before using this as project evidence in an interview.
+
+SPDX-License-Identifier: MIT
